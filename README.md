@@ -1,0 +1,1 @@
+# zadachaZaLambovChast1NaGabi
